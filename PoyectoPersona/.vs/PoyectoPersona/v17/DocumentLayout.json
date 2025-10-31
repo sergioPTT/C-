@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|c:\\users\\sergio.paredes-beca\\source\\repos\\poyectopersona\\poyectopersona\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|solutionrelative:poyectopersona\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|c:\\users\\sergio.paredes-beca\\source\\repos\\poyectopersona\\poyectopersona\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|solutionrelative:poyectopersona\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|c:\\users\\sergio.paredes-beca\\source\\repos\\poyectopersona\\poyectopersona\\poyectopersona.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C82B55B-2D0C-4BBF-B647-D0ACBBF7DC5F}|PoyectoPersona\\PoyectoPersona.csproj|solutionrelative:poyectopersona\\poyectopersona.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\Program.cs",
+              "RelativeDocumentMoniker": "PoyectoPersona\\Program.cs",
+              "ToolTip": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\Program.cs",
+              "RelativeToolTip": "PoyectoPersona\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:27:45.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\Persona.cs",
+              "RelativeDocumentMoniker": "PoyectoPersona\\Persona.cs",
+              "ToolTip": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\Persona.cs",
+              "RelativeToolTip": "PoyectoPersona\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:27:44.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PoyectoPersona",
+              "DocumentMoniker": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\PoyectoPersona.csproj",
+              "RelativeDocumentMoniker": "PoyectoPersona\\PoyectoPersona.csproj",
+              "ToolTip": "C:\\Users\\sergio.paredes-beca\\source\\repos\\PoyectoPersona\\PoyectoPersona\\PoyectoPersona.csproj",
+              "RelativeToolTip": "PoyectoPersona\\PoyectoPersona.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T12:27:41.627Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

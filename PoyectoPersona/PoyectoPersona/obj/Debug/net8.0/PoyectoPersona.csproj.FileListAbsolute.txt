@@ -1,0 +1,14 @@
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\bin\Debug\net8.0\PoyectoPersona.exe
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\bin\Debug\net8.0\PoyectoPersona.deps.json
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\bin\Debug\net8.0\PoyectoPersona.runtimeconfig.json
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\bin\Debug\net8.0\PoyectoPersona.dll
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\bin\Debug\net8.0\PoyectoPersona.pdb
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.AssemblyInfoInputs.cache
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.AssemblyInfo.cs
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.csproj.CoreCompileInputs.cache
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.dll
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\refint\PoyectoPersona.dll
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.pdb
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\PoyectoPersona.genruntimeconfig.cache
+C:\Users\sergio.paredes-beca\source\repos\PoyectoPersona\PoyectoPersona\obj\Debug\net8.0\ref\PoyectoPersona.dll
